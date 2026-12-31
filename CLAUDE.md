@@ -8,6 +8,7 @@ In-memory parking lot domain model, built spec-first with strict TDD.
 ## Documentation layout
 - `doc/specs/<feature>.md` – business rules, examples, counter-examples (Example Mapping). Source of truth for behaviour.
 - `doc/tasks/<feature>/task<N>.md` – ordered implementation tasks for that spec, each with a test checklist.
+- `doc/tasks/<feature>/progress.md` – task status per feature (see Progress tracking).
 - `doc/tech-stack.md` – language, tooling, commands, conventions.
 
 ## Workflow
@@ -24,6 +25,13 @@ In-memory parking lot domain model, built spec-first with strict TDD.
 - Tests use the spec's business language; one test per spec example / table row.
 - After a test is green, tick its checkbox in the task file.
 - A task is done when all checkboxes are ticked and the "Done when" criteria are met – then stop and report before starting the next task.
+
+## Progress tracking
+- Each feature has `doc/tasks/<feature>/progress.md` (task status, commit, carry-over notes).
+- At the start of a session, read the progress file(s) to find where we left off; resume an
+  in-progress task from the unticked checkboxes in its task file.
+- After a task is done and committed, update its row (status + commit hash), mark the next
+  task as next, and record any carry-over notes.
 
 ## Learning-oriented comments
 The user is learning Python (background: C++, Java). In both `src/` and `tests/`:
