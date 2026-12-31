@@ -25,6 +25,12 @@ In-memory parking lot domain model, built spec-first with strict TDD.
 - After a test is green, tick its checkbox in the task file.
 - A task is done when all checkboxes are ticked and the "Done when" criteria are met – then stop and report before starting the next task.
 
+## Learning-oriented comments
+The user is learning Python (background: C++, Java). In both `src/` and `tests/`:
+- Add short inline comments explaining Python idioms that may be new to a C++/Java developer (e.g. dataclasses, comprehensions, `@property`, `is` vs `==`, naming conventions, pytest features), with a Java/C++ analogy where it helps.
+- Explain each idiom where it first appears in a file; don't repeat it on every occurrence.
+- Don't comment trivial code or restate what the code obviously does.
+
 ## Collaboration
 - Show drafts (specs, tasks, plans, config) in chat for review before creating or changing files under `doc/` or root config.
 - Don't change an approved spec without asking.
