@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "In-memory parking lot domain model"
 readme = "README.md"
 authors = [
-    { name = "bioly", email = "lukasz.letocha@gmail.com" }
+    { name = "bioly" }
 ]
 requires-python = ">=3.14"
 dependencies = []
