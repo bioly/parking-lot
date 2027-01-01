@@ -1,6 +1,11 @@
 from dataclasses import dataclass
 from enum import Enum
 
+# Absolute import from our own package (src/parking_lot/vehicle.py), like a Java
+# `import parking_lot.vehicle.VehicleType;`. Standard-library imports come first, then ours
+# (ruff's "I" rule enforces that order).
+from parking_lot.vehicle import VehicleType
+
 
 # Subclassing Enum works like a Java enum: SpotType.COVERED and SpotType.OPEN are the
 # only instances. Each member has a value ("covered"), readable as SpotType.COVERED.value.
@@ -48,6 +53,9 @@ class ParkingLot:
     @property
     def spots(self) -> tuple[Spot, ...]:
         return tuple(self._spots)
+
+    def accepts(self, vehicle_type: VehicleType) -> bool:
+        return vehicle_type is VehicleType.CAR
 
     def free_count(self, spot_type: SpotType) -> int:
         return len(self._free_spots(spot_type))

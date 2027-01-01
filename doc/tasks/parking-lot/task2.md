@@ -7,8 +7,8 @@
 Decide whether an arriving vehicle may enter at all.
 
 ## Tests (red → green)
-- [ ] A car is accepted.
-- [ ] A motorcycle (any non-car) is refused even though spots are free.
+- [x] A car is accepted.
+- [x] A motorcycle (any non-car) is refused even though spots are free.
 
 ## Done when
 Entry rejects non-cars before any spot is considered.
